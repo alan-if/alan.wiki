@@ -16,7 +16,9 @@ The ALAN Wiki is dedicated to documenting the ALAN compiler and interpreter, and
 
 This Wiki _is not_ about learning to create adventures with Alan — there are other projects for that purpose, like the [Alan Docs] and [Alan by Examples] repositories.
 
-In the collaborative spirit of the ALAN-IF community, this Wiki is open to anyone's contributions; so feel free to edit the existing contents and add new pages.
+In the collaborative spirit of the ALAN-IF community, this Wiki is open to anyone's contributions; so feel free to edit the existing contents and add new pages. All contents submitted to this Wiki are released into the public domain via the [CC0 1.0 Universal] dedication.
+
+For more info, see the [Contributing] and [License] pages.
 
 If you have any questions, please [open an issue] or contact the Alan community via email on the [Alan Yahoo Group].
 
@@ -68,7 +70,9 @@ If you have any questions, please [open an issue] or contact the Alan community 
                                REFERENCE LINKS
 ------------------------------------------------------------------------------>
 
-[open an issue]: https://github.com/alan-if/alan/issues "Click to open an issue"
+[open an issue]: https://github.com/alan-if/alan/issues/new "Click to open an issue"
+
+[CC0 1.0 Universal]: https://creativecommons.org/publicdomain/zero/1.0/ "Learn more about Creative Commons 0"
 
 <!-- ALAN -->
 
@@ -130,5 +134,10 @@ If you have any questions, please [open an issue] or contact the Alan community 
 <!-- Wikipedia -->
 
 [Interactive Fiction]: https://en.wikipedia.org/wiki/Interactive_fiction "See Wikipedia page on Interactive Fiction"
+
+<!-- Wiki Pages -->
+
+[Contributing]: ./Contributing "Go to the 'Contributing' page"
+[License]: ./License "Go to the 'License' page"
 
 <!-- EOF -->
