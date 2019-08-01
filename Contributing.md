@@ -1,5 +1,3 @@
-# Contributors' Guidelines
-
 A few guidelines for submitting contents to the __[ALAN Wiki]__.
 
 > __WIP NOTE__ — These guidelines are still work in progress.
