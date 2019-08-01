@@ -1,0 +1,134 @@
+######################################
+# ALAN IF Wiki
+# https://github.com/alan-if/alan/wiki
+######################################
+* text=auto
+
+## ==========
+## Alan Files
+## ==========
+*.a3c      binary
+*.a3r      binary
+*.alan     text
+*.i        text
+*.ifid     text
+*.sav      binary
+
+## ===================
+## Game Scripts & Logs
+## ===================
+*.log      text
+*.a3log    text
+*.a3sol    text
+
+## =============
+## AlanIDE Files
+## =============
+.project   text
+
+## =============
+## SHELL SCRIPTS
+## =============
+*.bat      text eol=crlf
+*.sh       text eol=lf
+*.ps1      text eol=crlf
+*.sed      text eol=lf
+
+## ===================
+## DOCUMENTATION FILES
+## ===================
+*.docx       binary
+*.markdown   text
+*.md         text
+*.odt        binary
+*.pdf        binary
+*.txt        text
+COPYING      text
+*LICENSE     text
+UNLICENSE    text
+
+## ============
+## CONFIG FILES
+## ============
+*.cnf          text
+*.conf         text
+*.config       text
+*.ini          text
+*.prefs        text
+.editorconfig  text
+.gitattributes text
+.gitconfig     text
+.gitignore     text
+.gitkeep       text
+.gitmodules    text eol=lf
+
+## ==================
+## Binary executables
+## ==================
+*.exe   binary
+*.app   binary
+*.out   binary
+
+## ========
+## ARCHIVES
+## ========
+*.7z    binary
+*.gz    binary
+*.jar   binary
+*.rar   binary
+*.tar   binary
+*.zip   binary
+
+## ========
+## GRAPHICS
+## ========
+*.ai    binary
+*.bmp   binary
+*.eps   binary
+*.gif   binary
+*.ico   binary
+*.jng   binary
+*.jp2   binary
+*.jpg   binary
+*.jpeg  binary
+*.jpx   binary
+*.jxr   binary
+*.png   binary
+*.psb   binary
+*.psd   binary
+*.svg   binary
+*.svgz  binary
+*.tif   binary
+*.tiff  binary
+*.wbmp  binary
+*.webp  binary
+
+# ==============================================================================
+#                                GitHub Linguist
+# ==============================================================================
+#  https://github.com/github/linguist
+#
+# Manually define/override some extension so that GitHub's Linguist library can
+# use proper syntax highlighting on GitHub's WebUI.
+
+# NOTE: Alan syntax is not supported by Linguist:
+#      https://github.com/github/linguist/blob/master/lib/linguist/languages.yml
+
+## ==================
+## Alan Related Files
+## ==================
+# Even if Alan syntax is not supported, hopefully these settings might help the
+# repo statics to show up correctly (long-shot guess):
+*.alan    linguist-language=Alan
+*.i       linguist-language=Alan
+
+# Set solutions and transcripts as Text (prose):
+*.a3sol   linguist-language=Text
+*.a3log   linguist-language=Text
+
+## =============
+## AlanIDE Files
+## =============
+.project   linguist-language=XML
+
+# EOF #
