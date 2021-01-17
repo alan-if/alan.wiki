@@ -8,7 +8,7 @@ The philosophy behind the Alan language is to provide an IF-authoring tool which
 
 Unlike other IF authoring tools, Alan doesn't ship with a built-in library; instead, it provides all the basic tools to build your own adventure world according to your needs, from the ground up. It's entirely up to the author who decides which verbs/commands to include in his/her game, and which kind of objects and actors should populate it.
 
-Likewise, Alan doesn't impose any spoken language either. Although there are built-in presets to simplify creating adventures in English, German and Sweedish, authors are by no means limited to those languages, and can build an adventure in any language that uses the roman alphabet. As a matter of fact, Alan is probably the easiest IF authoring tool to work with for western languages other than English.
+Likewise, Alan doesn't impose any spoken language either. Although there are built-in presets to simplify creating adventures in English, German and Swedish, authors are by no means limited to those languages, and can build an adventure in any language that uses the roman alphabet. As a matter of fact, Alan is probably the easiest IF authoring tool to work with for western languages other than English.
 
 # About This Wiki
 
