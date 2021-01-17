@@ -25,7 +25,7 @@ If you have any questions, please [open an issue] or contact the Alan community 
 # Useful External Links
 
 - [www.AlanIF.se][Alan] — the Alan website.
-- [Alan Yahoo Group] — for community help, announcements and discussions.
+- [Alan Google Group] — for community help, announcements and discussions.
 - [Alan sources on Bitbucket][Alan Bitbucket] — source code repository on Bitbucket.
 - [Alan sources on GitHub][Alan GitHub] — source code repository on GitHub.
 - [Alan IF Development team] — GitHub profile and public projects.
@@ -78,7 +78,7 @@ If you have any questions, please [open an issue] or contact the Alan community 
 
 [Alan]: https://www.alanif.se/ "Visit the Alan website"
 [Alan IF]: https://www.alanif.se/ "Visit the Alan website"
-[Alan Yahoo Group]: https://groups.yahoo.com/neo/groups/alan-if/info "Visit the Alan-IF group on Yahoo"
+[Alan Google Group]: https://groups.google.com/g/alan-if "Visit the Alan-IF group on Google"
 [Alan Bitbucket]: https://bitbucket.org/alanif/alan/ "Visit the Alan source repository on Bitbucket"
 [Alan GitHub]: https://github.com/alan-if/alan/ "Visit the Alan source repository on GitHub"
 [Alan SDK]: https://www.alanif.se/download-alan-v3/development-kits "Go to the Alan SDK section of the Alan website"
