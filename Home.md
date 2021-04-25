@@ -26,14 +26,14 @@ If you have any questions, please [open an issue] or contact the Alan community 
 
 - [www.AlanIF.se][Alan] — the Alan website.
 - [Alan Google Group] — for community help, announcements and discussions.
-- [Alan sources on Bitbucket][Alan Bitbucket] — source code repository on Bitbucket.
-- [Alan sources on GitHub][Alan GitHub] — source code repository on GitHub.
+- [Alan source code] — Alan source code repository on GitHub.
 - [Alan IF Development team] — GitHub profile and public projects.
 
 ## Documentation and Tutorials
 
-- [Alan Docs] — GitHub repository for Alan documentation.
-- _[The Alan Manual]_ — online-readable version of the latest _ALAN Adventure Language Reference Manual_.
+- [Alan Docs] — Source repository of the Alan documentation (AsciiDoc) on GitHub.
+- [Alan Docs website] — Official Alan documentation website, where you can read and download various documents.
+- _[The Alan Manual]_ — on-line version of the latest _ALAN Adventure Language Reference Manual_.
 - _[Alan Cookbook v2]_ — by [Anssi Räisänen].
 - _[The Alan Beginner's Guide]_ — by Michael Arnaud (2006). [Tutorial source files available](https://github.com/alan-if/alan-docs/tree/master/alanguide/alanguide-code).
 - _[Alan IDE Reference Guide]_ — by Robert DeFord (2018).
@@ -47,8 +47,14 @@ If you have any questions, please [open an issue] or contact the Alan community 
 
 - [Alan Standard Library] — by [Anssi Räisänen], GitHub repository.
 - [Alan Library v0.6.2] — an earlier (but still working) library (2002–2007), mainly used to compile legacy adventures.
-- [Alan StdLibLab] — experimental playground for variations on the Alan StdLib.
-- [Alan Italian] — Italian port of the Alan StdLib.
+- [Alan Italian] — Italian port of the Alan StdLib, by [Tristano Ajmone].
+- [Alan Spanish] — the pALANte library, by Bruce Humphrey and Marcos Donnantuoni.
+
+## Internationalization
+
+- [Alan i18n] — GitHub repository.
+
+The goal of the __ALAN Internationalization Project__ is to provide multi-language translations of a basic ALAN IF library to begin creating text adventures in different languages, and provide reference implementations to add support for new locales.
 
 ## Editors
 
@@ -56,15 +62,13 @@ If you have any questions, please [open an issue] or contact the Alan community 
     + [AlanIDE info page].
     + _[Alan IDE Reference Guide]_ — by Robert DeFord (2018), PDF document.
     + [AlanIDE sources] — JAVA source files, on GitHub.
-- [Sublime Alan] — [Sublime Text 3] package for Alan 3 (working Alpha).
+- [Sublime Alan] — Alan 3 package for [Sublime Text 3]  (usable Alpha).
 
 ## Miscellanea
 
 - [Alan Goodies] — a collection of assorted assets for Alan.
-- [Alan Builder] — a [Travis CI] compliant build tool for Alan IF adventures projects.
-- [Alan Bugs Testbed] — collaborative project to report and test Alan bugs.
 - [Alan Repository Template] — A boilerplate for quickly creating Alan repositories with the right settings.
-
+- [Alan Bugs Testbed] — collaborative project to report and test Alan bugs.
 
 <!-----------------------------------------------------------------------------
                                REFERENCE LINKS
@@ -79,8 +83,7 @@ If you have any questions, please [open an issue] or contact the Alan community 
 [Alan]: https://www.alanif.se/ "Visit the Alan website"
 [Alan IF]: https://www.alanif.se/ "Visit the Alan website"
 [Alan Google Group]: https://groups.google.com/g/alan-if "Visit the Alan-IF group on Google"
-[Alan Bitbucket]: https://bitbucket.org/alanif/alan/ "Visit the Alan source repository on Bitbucket"
-[Alan GitHub]: https://github.com/alan-if/alan/ "Visit the Alan source repository on GitHub"
+[Alan source code]: https://github.com/alan-if/alan/ "Visit the Alan source repository on GitHub"
 [Alan SDK]: https://www.alanif.se/download-alan-v3/development-kits "Go to the Alan SDK section of the Alan website"
 
 [Artistic License 2.0]: https://opensource.org/licenses/Artistic-2.0
@@ -96,40 +99,37 @@ If you have any questions, please [open an issue] or contact the Alan community 
 
 [Alan Standard Library]: https://github.com/AnssiR66/AlanStdLib/ "Visit the official repository of the Alan Standard Library on GitHub"
 
-<!-- misc Alan projects  -->
+<!-- Alan Libraries -->
 
-[Alan Bugs Testbed]: https://github.com/alan-if/alan-bugs-testbed "Visit the Alan Bugs Testbed project on GitHub"
-[Alan Builder]: https://github.com/alan-if/Alan-Builder "Visit the Alan Builder project on GitHub"
-[Alan Goodies]: https://github.com/tajmone/alan-goodies "Visit the Alan Goodies project on GitHub"
+[Alan i18n]: https://github.com/alan-if/alan-i18n "Visit the ALAN Internationalization Project on GitHub"
 [Alan Italian]: https://github.com/tajmone/Alan3-Italian "Visit the Alan Italian project on GitHub"
 [Alan Library v0.6.2]: https://github.com/tajmone/alan-goodies/tree/master/libs "View Alan Lib v0.6.2 at the 'Alan Goodies' project"
+[Alan Spanish]: https://github.com/alan-if/alan-i18n/tree/main/alan_es "View the pALANte library at Alani18n"
+
+<!-- misc Alan projects -->
+
+[Alan Bugs Testbed]: https://github.com/alan-if/alan-bugs-testbed "Visit the Alan Bugs Testbed project on GitHub"
+[Alan Goodies]: https://github.com/tajmone/alan-goodies "Visit the Alan Goodies project on GitHub"
 [Alan Repository Template]: https://github.com/alan-if/alan-repository-template "Visit the Alan Repository Template on GitHub"
-[Alan StdLibLab]: https://github.com/tajmone/Alan-StdLibLab "Visit the Alan StdLibLab project on GitHub"
 [Sublime Alan]: https://github.com/tajmone/sublime-alan "Visit the Sublime Alan project on GitHub"
 
 <!-- Alan docs & tutorials -->
 
 [Alan Docs]: https://github.com/alan-if/alan-docs "Visit the Alan Docs project on GitHub"
-[The Alan Manual]: http://htmlpreview.github.io/?https://github.com/alan-if/alan-docs/blob/master/manual/manual.html "Live HTML preview of the Alan Manual"
-[Alan Cookbook v2]: https://www.alanif.se/download-alan-v3/all-downloads/documentation/alan-cookbook-v2 "Go to the 'Alan Cookbook' download page on Alan website"
+[Alan Docs website]: https://git.io/alan-docs "Visit the Alan Docs website"
 
+[The Alan Manual]: https://alan-if.github.io/alan-docs/manual-beta/manual.html "The Alan Manual, on-line edition"
 [The Alan Beginner's Guide]: http://htmlpreview.github.io/?https://github.com/alan-if/alan-docs/blob/master/alanguide/alanguide.html "Live HTML preview of the Alan Beginner's Guide"
+
+[Alan Cookbook v2]: https://www.alanif.se/download-alan-v3/all-downloads/documentation/alan-cookbook-v2 "Go to the 'Alan Cookbook' download page on Alan website"
 
 [Samples & examples for Alan v3]: https://www.alanif.se/information/samples
 [Alan by Examples]: https://github.com/alan-if/alan-by-examples "Visit the Alan by Examples project"
 
 <!-- 3rd party tools & services -->
 
-[Sublime Text 3]: https://www.sublimetext.com/ "Visit Sublime Text website"
+[Sublime Text 3]: https://www.sublimetext.com/3 "Visit Sublime Text website"
 [Travis CI]: https://travis-ci.com/ "Visit Travis CI website"
-
-<!-- people and organizations -->
-
-[Alan IF Development team]: https://github.com/alan-if "Visit the Alan Interactive Fiction Development team organization on GitHub"
-
-[Anssi Räisänen]: https://github.com/AnssiR66 "View Anssi Räisänen's GitHub profile"
-[Tristano Ajmone]: https://github.com/tajmone "View Tristano Ajmone's GitHub profile"
-[Thomas Nilefalk]: https://github.com/thoni56 "View Thomas Nilefalk's GitHub profile"
 
 <!-- Wikipedia -->
 
@@ -139,5 +139,13 @@ If you have any questions, please [open an issue] or contact the Alan community 
 
 [Contributing]: ./Contributing "Go to the 'Contributing' page"
 [License]: ./License "Go to the 'License' page"
+
+<!-- people and organizations -->
+
+[Alan IF Development team]: https://github.com/alan-if "Visit the Alan Interactive Fiction Development team organization on GitHub"
+
+[Anssi Räisänen]: https://github.com/AnssiR66 "View Anssi Räisänen's GitHub profile"
+[Tristano Ajmone]: https://github.com/tajmone "View Tristano Ajmone's GitHub profile"
+[Thomas Nilefalk]: https://github.com/thoni56 "View Thomas Nilefalk's GitHub profile"
 
 <!-- EOF -->
