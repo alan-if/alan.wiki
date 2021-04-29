@@ -92,7 +92,6 @@ The goal of the __ALAN Internationalization Project__ is to provide multi-langua
 
 [AlanIDE]: https://www.alanif.se/download-alan-v3/alanide "Go to the AlanIDE download page on Alan website"
 [AlanIDE info page]: https://www.alanif.se/information/alanide/alanide-intro "View the AlanIDE information page on Alan website"
-[Alan IDE Reference Guide]: https://github.com/alan-if/alan-docs/blob/master/ideguide/ideguide.pdf "Get the 'Alan IDE Reference Guide' (PDF format)"
 [AlanIDE sources]: https://github.com/thoni56/alanide "Visit the AlanIDE source repository on GitHub"
 
 <!-- Alan StdLib -->
@@ -119,7 +118,8 @@ The goal of the __ALAN Internationalization Project__ is to provide multi-langua
 [Alan Docs website]: https://git.io/alan-docs "Visit the Alan Docs website"
 
 [The Alan Manual]: https://alan-if.github.io/alan-docs/manual-beta/manual.html "The Alan Manual, on-line edition"
-[The Alan Beginner's Guide]: http://htmlpreview.github.io/?https://github.com/alan-if/alan-docs/blob/master/alanguide/alanguide.html "Live HTML preview of the Alan Beginner's Guide"
+[The Alan Beginner's Guide]: https://alan-if.github.io/alan-docs/alanguide/alanguide.html "The Alan Beginner's Guide (HTML edition)"
+[Alan IDE Reference Guide]: https://alan-if.github.io/alan-docs/ideguide/ideguide.pdf "Get the 'Alan IDE Reference Guide' (PDF format)"
 
 [Alan Cookbook v2]: https://www.alanif.se/download-alan-v3/all-downloads/documentation/alan-cookbook-v2 "Go to the 'Alan Cookbook' download page on Alan website"
 
