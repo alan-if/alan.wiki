@@ -32,11 +32,11 @@ If you have any questions, please [open an issue] or contact the Alan community 
 ## Documentation and Tutorials
 
 - [Alan Docs] — Source repository of the Alan documentation (AsciiDoc) on GitHub.
-- [Alan Docs website] — Official Alan documentation website, where you can read and download various documents.
-- _[The Alan Manual]_ — on-line version of the latest _ALAN Adventure Language Reference Manual_.
-- _[Alan Cookbook v2]_ — by [Anssi Räisänen].
-- _[The Alan Beginner's Guide]_ — by Michael Arnaud (2006). [Tutorial source files available](https://github.com/alan-if/alan-docs/tree/master/alanguide/alanguide-code).
-- _[Alan IDE Reference Guide]_ — by Robert DeFord (2018).
+- [Alan Docs website] — Official Alan documentation website, where you can read and download various documents:
+    + _[The Alan Manual]_ — on-line version of the latest _ALAN Adventure Language Reference Manual_.
+    + _[Alan Cookbook v2]_ — by [Anssi Räisänen].
+    + _[The Alan Beginner's Guide]_ — by Michael Arnaud (2006). [Tutorial source files available](https://github.com/alan-if/alan-docs/tree/master/alanguide/alanguide-code).
+    + _[Alan IDE Reference Guide]_ — by Robert DeFord (2018).
 
 ## Code Examples
 
@@ -86,7 +86,7 @@ The goal of the __ALAN Internationalization Project__ is to provide multi-langua
 [Alan source code]: https://github.com/alan-if/alan/ "Visit the Alan source repository on GitHub"
 [Alan SDK]: https://www.alanif.se/download-alan-v3/development-kits "Go to the Alan SDK section of the Alan website"
 
-[Artistic License 2.0]: https://opensource.org/licenses/Artistic-2.0
+[Artistic License 2.0]: https://opensource.org/licenses/Artistic-2.0 "View the full text of the Artistic License 2.0"
 
 <!-- AlanIDE -->
 
@@ -120,8 +120,7 @@ The goal of the __ALAN Internationalization Project__ is to provide multi-langua
 [The Alan Manual]: https://alan-if.github.io/alan-docs/manual-beta/manual.html "The Alan Manual, on-line edition"
 [The Alan Beginner's Guide]: https://alan-if.github.io/alan-docs/alanguide/alanguide.html "The Alan Beginner's Guide (HTML edition)"
 [Alan IDE Reference Guide]: https://alan-if.github.io/alan-docs/ideguide/ideguide.pdf "Get the 'Alan IDE Reference Guide' (PDF format)"
-
-[Alan Cookbook v2]: https://www.alanif.se/download-alan-v3/all-downloads/documentation/alan-cookbook-v2 "Go to the 'Alan Cookbook' download page on Alan website"
+[Alan Cookbook v2]: https://alan-if.github.io/alan-docs/alancookbook/alancookbookv2.pdf "Get the 'Alan Cookbook' (PDF format)"
 
 [Samples & examples for Alan v3]: https://www.alanif.se/information/samples
 [Alan by Examples]: https://github.com/alan-if/alan-by-examples "Visit the Alan by Examples project"
