@@ -26,7 +26,7 @@ The library used to be hosted in the [ALAN repository], up to [commit c44766fa]
 
 A fully functional version of the latest **[ALAN Library v0.6.2]** can now be found in the **[Alan Goodies]** project, with minor fixes by [Tristano Ajmone] that resolved a couple of small bugs:
 
-- https://github.com/tajmone/alan-goodies/tree/master/libs/ALAN-Library_0.6
+- https://github.com/alan-if/alan-goodies/tree/master/libs/ALAN-Library_0.6
 
 Although still fully functional with the latest ALAN 3 release, it's now mostly used for legacy purposes, to compile old adventures that depend on it, since it doesn't take advantage of many new features that were added to ALAN in the course of time (the library was last updated circa 2007).
 
@@ -57,11 +57,11 @@ It's still actively developed, on GitHub:
 [ALAN repository]: https://github.com/alan-if/alan "Visit the official ALAN repository on GitHub"
 [commit c44766fa]: https://github.com/alan-if/alan/tree/c44766faea7539806a01fa6e8bee2c84fa0b2c36
 
-[Alan Goodies]: https://github.com/tajmone/alan-goodies "Visit the Alan Goodies repository on GitHub"
+[Alan Goodies]: https://github.com/alan-if/alan-goodies "Visit the Alan Goodies repository on GitHub"
 
 <!-- Libs -->
 
-[ALAN Library v0.6.2]: https://github.com/tajmone/alan-goodies/tree/master/libs/ALAN-Library_0.6 "View the ALAN Library v0.6.2 at the Alan Goodies repository"
+[ALAN Library v0.6.2]: https://github.com/alan-if/alan-goodies/tree/master/libs/ALAN-Library_0.6 "View the ALAN Library v0.6.2 at the Alan Goodies repository"
 
 [ALAN Library 1]: https://www.alanif.se/download-alan-v3/download-library/library-v1-00 "Go to the download page of ALAN Library v1.0 on ALAN website"
 

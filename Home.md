@@ -102,13 +102,13 @@ The goal of the __ALAN Internationalization Project__ is to provide multi-langua
 
 [Alan i18n]: https://github.com/alan-if/alan-i18n "Visit the ALAN Internationalization Project on GitHub"
 [Alan Italian]: https://github.com/tajmone/Alan3-Italian "Visit the Alan Italian project on GitHub"
-[Alan Library v0.6.2]: https://github.com/tajmone/alan-goodies/tree/master/libs "View Alan Lib v0.6.2 at the 'Alan Goodies' project"
+[Alan Library v0.6.2]: https://github.com/alan-if/alan-goodies/tree/master/libs "View Alan Lib v0.6.2 at the 'Alan Goodies' project"
 [Alan Spanish]: https://github.com/alan-if/alan-i18n/tree/main/alan_es "View the pALANte library at Alani18n"
 
 <!-- misc Alan projects -->
 
 [Alan Bugs Testbed]: https://github.com/alan-if/alan-bugs-testbed "Visit the Alan Bugs Testbed project on GitHub"
-[Alan Goodies]: https://github.com/tajmone/alan-goodies "Visit the Alan Goodies project on GitHub"
+[Alan Goodies]: https://github.com/alan-if/alan-goodies "Visit the Alan Goodies project on GitHub"
 [Alan Repository Template]: https://github.com/alan-if/alan-repository-template "Visit the Alan Repository Template on GitHub"
 [Sublime Alan]: https://github.com/tajmone/sublime-alan "Visit the Sublime Alan project on GitHub"
 
