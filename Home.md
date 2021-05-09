@@ -45,8 +45,9 @@ If you have any questions, please [open an issue] or contact the Alan community 
 
 ## Libraries
 
-- [Alan Standard Library] — by [Anssi Räisänen], GitHub repository.
-- [Alan Library v0.6.2] — an earlier (but still working) library (2002–2007), mainly used to compile legacy adventures.
+- [Alan Standard Library 2] (2016–) — by [Anssi Räisänen], GitHub repository.
+- [Alan Standard Library 1] (2010–2011) — by [Anssi Räisänen], at [Alan Goodies], for compiling legacy Alan3 adventures.
+- [Alan Library v0.6.2]  (2001–2007) — an earlier (but still working) library, for compiling legacy Alan3 adventures.
 - [Alan Italian] — Italian port of the Alan StdLib, by [Tristano Ajmone].
 - [Alan Spanish] — the pALANte library, by Bruce Humphrey and Marcos Donnantuoni.
 
@@ -94,12 +95,10 @@ The goal of the __ALAN Internationalization Project__ is to provide multi-langua
 [AlanIDE info page]: https://www.alanif.se/information/alanide/alanide-intro "View the AlanIDE information page on Alan website"
 [AlanIDE sources]: https://github.com/thoni56/alanide "Visit the AlanIDE source repository on GitHub"
 
-<!-- Alan StdLib -->
+<!-- Alan libraries -->
 
-[Alan Standard Library]: https://github.com/AnssiR66/AlanStdLib/ "Visit the official repository of the Alan Standard Library on GitHub"
-
-<!-- Alan Libraries -->
-
+[Alan Standard Library 1]: https://github.com/alan-if/alan-goodies/tree/master/libs/ALAN-Stdandard-Library_1.00 "View the ALAN Standard Library v1.00  at the Alan Goodies repository"
+[Alan Standard Library 2]: https://github.com/AnssiR66/AlanStdLib/ "Visit the official repository of the Alan Standard Library on GitHub"
 [Alan i18n]: https://github.com/alan-if/alan-i18n "Visit the ALAN Internationalization Project on GitHub"
 [Alan Italian]: https://github.com/tajmone/Alan3-Italian "Visit the Alan Italian project on GitHub"
 [Alan Library v0.6.2]: https://github.com/alan-if/alan-goodies/tree/master/libs "View Alan Lib v0.6.2 at the 'Alan Goodies' project"
