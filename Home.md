@@ -63,7 +63,7 @@ The goal of the __ALAN Internationalization Project__ is to provide multi-langua
     + [AlanIDE info page].
     + _[Alan IDE Reference Guide]_ — by Robert DeFord (2018), PDF document.
     + [AlanIDE sources] — JAVA source files, on GitHub.
-- [Sublime Alan] — Alan 3 package for [Sublime Text 3]  (usable Alpha).
+- [Sublime Alan IF] — Alan 3 package for [Sublime Text 4]  (usable Alpha).
 
 ## Miscellanea
 
@@ -109,7 +109,7 @@ The goal of the __ALAN Internationalization Project__ is to provide multi-langua
 [Alan Bugs Testbed]: https://github.com/alan-if/alan-bugs-testbed "Visit the Alan Bugs Testbed project on GitHub"
 [Alan Goodies]: https://github.com/alan-if/alan-goodies "Visit the Alan Goodies project on GitHub"
 [Alan Repository Template]: https://github.com/alan-if/alan-repository-template "Visit the Alan Repository Template on GitHub"
-[Sublime Alan]: https://github.com/tajmone/sublime-alan "Visit the Sublime Alan project on GitHub"
+[Sublime Alan IF]: https://github.com/tajmone/sublime-alan-if "Visit the Sublime Alan IF project on GitHub"
 
 <!-- Alan docs & tutorials -->
 
@@ -126,7 +126,7 @@ The goal of the __ALAN Internationalization Project__ is to provide multi-langua
 
 <!-- 3rd party tools & services -->
 
-[Sublime Text 3]: https://www.sublimetext.com/3 "Visit Sublime Text website"
+[Sublime Text 4]: https://www.sublimetext.com "Visit Sublime Text website"
 [Travis CI]: https://travis-ci.com/ "Visit Travis CI website"
 
 <!-- Wikipedia -->
