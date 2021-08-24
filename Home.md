@@ -28,6 +28,7 @@ If you have any questions, please [open an issue] or contact the Alan community 
 - [Alan Google Group] — for community help, announcements and discussions.
 - [Alan source code] — Alan source code repository on GitHub.
 - [Alan IF Development team] — GitHub profile and public projects.
+- [Alan Features Wish-list] — at ALAN Discussions.
 
 ## Documentation and Tutorials
 
@@ -86,6 +87,7 @@ The goal of the __ALAN Internationalization Project__ is to provide multi-langua
 [Alan Google Group]: https://groups.google.com/g/alan-if "Visit the Alan-IF group on Google"
 [Alan source code]: https://github.com/alan-if/alan/ "Visit the Alan source repository on GitHub"
 [Alan SDK]: https://www.alanif.se/download-alan-v3/development-kits "Go to the Alan SDK section of the Alan website"
+[Alan Features Wish-list]: https://github.com/alan-if/alan/discussions/categories/ideas-wishes "ALAN Repository: Discussions » Ideas & Wishes"
 
 [Artistic License 2.0]: https://opensource.org/licenses/Artistic-2.0 "View the full text of the Artistic License 2.0"
 
