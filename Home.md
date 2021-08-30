@@ -32,12 +32,13 @@ If you have any questions, please [open an issue] or contact the Alan community 
 
 ## Documentation and Tutorials
 
-- [Alan Docs] — Source repository of the Alan documentation (AsciiDoc) on GitHub.
-- [Alan Docs website] — Official Alan documentation website, where you can read and download various documents:
+- [Alan Docs] — source repository of the Alan documentation (AsciiDoc) on GitHub.
+- [Alan Docs website] — official Alan documentation website, where you can read and download various documents:
     + _[The Alan Manual]_ — on-line version of the latest _ALAN Adventure Language Reference Manual_.
     + _[Alan Cookbook v2]_ — by [Anssi Räisänen].
     + _[The Alan Beginner's Guide]_ — by Michael Arnaud (2006). [Tutorial source files available](https://github.com/alan-if/alan-docs/tree/master/alanguide/alanguide-code).
     + _[Alan IDE Reference Guide]_ — by Robert DeFord (2018).
+    + _[Alan Conversion Guide from v2 to v3]_ — by [Thomas Nilefalk].
 
 ## Code Examples
 
@@ -120,8 +121,9 @@ The goal of the __ALAN Internationalization Project__ is to provide multi-langua
 
 [The Alan Manual]: https://alan-if.github.io/alan-docs/manual-beta/manual.html "The Alan Manual, on-line edition"
 [The Alan Beginner's Guide]: https://alan-if.github.io/alan-docs/alanguide/alanguide.html "The Alan Beginner's Guide (HTML edition)"
-[Alan IDE Reference Guide]: https://alan-if.github.io/alan-docs/ideguide/ideguide.pdf "Get the 'Alan IDE Reference Guide' (PDF format)"
+[Alan Conversion Guide from v2 to v3]: https://alan-if.github.io/alan-docs/conversion/conversion.html "The Alan Conversion Guide (HTML edition)"
 [Alan Cookbook v2]: https://alan-if.github.io/alan-docs/alancookbook/alancookbookv2.pdf "Get the 'Alan Cookbook' (PDF format)"
+[Alan IDE Reference Guide]: https://alan-if.github.io/alan-docs/ideguide/ideguide.pdf "Get the 'Alan IDE Reference Guide' (PDF format)"
 
 [Samples & examples for Alan v3]: https://www.alanif.se/information/samples
 [Alan by Examples]: https://github.com/alan-if/alan-by-examples "Visit the Alan by Examples project"
